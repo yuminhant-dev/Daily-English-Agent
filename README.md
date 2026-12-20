@@ -89,7 +89,7 @@ Daily-English-Agent/
 ![Daily English Reading 精读工作流](reading.png)
 
 ### 新闻推荐运行结果
-![新闻推荐结果](screenshots/新闻推荐成功运行结果.png)
+![新闻推荐结果](screenshots/新闻推荐成功运行结果png.png)
 
 ### 英文新闻精读报告
 ![英文新闻精读报告](screenshots/英文新闻精读成功运行结果.png)
