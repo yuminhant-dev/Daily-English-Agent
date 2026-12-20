@@ -83,10 +83,10 @@ Daily-English-Agent/
 ## 8. 项目截图
 
 ### 主工作流
-![agent](screenshots/01-main-workflow.png)
+![Daily English Agent 主工作流](screenshots/agent.png)
 
 ### 精读工作流
-![reading](screenshots/02-reading-workflow.png)
+![Daily English Reading 精读工作流](screenshots/02-reading-workflow.png)
 
 ### 新闻推荐运行结果
 ![新闻推荐结果](screenshots/03-news-recommendation.png)
