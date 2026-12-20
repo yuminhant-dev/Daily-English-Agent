@@ -80,3 +80,16 @@ Daily-English-Agent/
 
 本项目为个人搭建的 AI Agent 工作流 MVP，重点探索多关键词检索、LLM 内容筛选、工作流编排以及多工作流 API 调用等应用场景。
 
+## 8. 项目截图
+
+### 主工作流
+![agent](screenshots/01-main-workflow.png)
+
+### 精读工作流
+![reading](screenshots/02-reading-workflow.png)
+
+### 新闻推荐运行结果
+![新闻推荐结果](screenshots/03-news-recommendation.png)
+
+### 英文新闻精读报告
+![英文新闻精读报告](screenshots/04-reading-report.png)
